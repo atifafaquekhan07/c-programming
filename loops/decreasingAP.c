@@ -6,11 +6,10 @@ int main()
     scanf("%d", &n);
     // 100 97 94 91 88 85 82 79 76 73........//
     int a = 100;
-    for (int i = 1; a>0; i++)
+    for (int i = 1; i<=n; i++)
     {
         printf("%d ", a);
         a = a - 3;
     }
-
     return 0;
 }
